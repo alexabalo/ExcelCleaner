@@ -6,7 +6,8 @@
 
 
 body{
-    background-color: #f8f9fa;
+    background-color: #143A25;
+   
 }
 
 .container{
@@ -17,4 +18,34 @@ body{
 .card{
     border-radius: 15px;
      border-radius: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+    justify-content: center;
+    align-items: center;
 }
+
+.header{
+    background-color: #277C4D;
+    border-radius: 10px;
+    color: #fff;
+    padding: 3rem;
+}
+
+
+#fileInput::file-selector-button{
+    background-color: #277C4D;
+    color: #fff;
+}
+
+.btn-primary{
+    background-color: #277C4D;
+    border: none;
+}
+
+.btn-primary:hover{
+    background-color: #fff;
+    color: #277C4D;
+    border: 2px solid #277C4D;
+
+}
+
+

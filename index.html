@@ -8,22 +8,24 @@
      <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <h1 class="text-center">ExcelCleaner</h1>
+ 
     <div class="container">
      
       <div class="card p-4">
-         
-        <h3 class="text-center mb-3">Bienvenido a ExcelCleaner</h3>
+         <div class="header mb-3">
+          <h3 class="text-center mb-3"> ExcelsCleaner</h3>
         <p class="text-center">Busca el excel que queres limpiar presiona limpiar Excel y listo, excellimpio de caracteres molestos.</p>
+         </div>
+        
 
-        <input id="fileInput" class="form-control mb-3" type="file" accept=".xlsx" multiple>
+        <input id="fileInput" class="form-control mb-3 rounded-pill" type="file" accept=".xlsx" multiple>
         <button id="processBtn" class="btn btn-primary w-50">Procesar Archivos</button>
 
         <div id="result" class="mt-4"></div>
       </div>
     </div>
 
-
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
     <script src="main.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   </body>
